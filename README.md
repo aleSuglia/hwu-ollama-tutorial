@@ -27,7 +27,7 @@ To run the script, first make sure you have the Ollama server running (by openin
 Then, you need to pull the model you want to use. For this tutorial, we will use the `llama3.2` model, therefore you need to run the following command:
 
 ```bash
-ollama pull llama3.2
+ollama pull llama3.2:1b
 ```
 
 > 💡 **Note:** you can check out other available models on [Ollama model library](https://ollama.com/library).
