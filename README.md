@@ -41,16 +41,16 @@ python llm_client.py
 
 or just run it in your favourite Python IDE.
 
-> ⚠️ **Warning:** if you got an error (`command not found` or something similar), you need to close and reopen your IDE. 
+> ⚠️ **Warning:** If you get an error ("command not found" or something similar), you need to close and reopen your IDE. 
 
 This script demonstrates the basic usage of the Ollama API for text-only LLMs.
 
 ### Interacting with a VLM: `vlm_client.py`
 
-You need to pull a vision model you want to use. For this tutorial, we will use the `llama3.2-vision` model, therefore you need to run the following command:
+You need to pull a vision model you want to use. For this tutorial, we will use the `qwen3-vl:2b-instruct` model, therefore you need to run the following command:
 
 ```bash
-ollama pull llama3.2-vision
+ollama pull qwen3-vl:2b-instruct
 ```
 
 To run the second script, use the following command:
@@ -61,13 +61,7 @@ python vlm_client.py
 
 This script provides an example of how to run vision+language models that are available in Ollama.
 
-> ⚠️ **Warning:** If you get an error that says that the model requires more system memory than is available on your machine, you can pull a lighter model instead:
->
-> ```bash
-> ollama pull qwen3-vl:2b-instruct
-> ```
->
-> If you want to use `qwen3-vl:2b-instruct`, you need to change the value of the `model_name` variable in `vlm_client.py` accordingly.
+> 💡 **Note:** You can check out other vision models such as `llama3.2-vision`, however, they might require more system memory than is available on your machine. If you want to use another model, you need to change the value of the `model_name` variable in `vlm_client.py` accordingly.
 
 ## Useful Commands
 
