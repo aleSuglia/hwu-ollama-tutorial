@@ -4,8 +4,8 @@ from pathlib import Path
 from ollama import chat
 
 # You can pass in the model name as a string
-# make sure that you "pull" the model first using olla pull <model_name>
-model_name = "llama3.2-vision"
+# make sure that you "pull" the model first using ollama pull <model_name>
+model_name = "qwen3-vl:2b-instruct"
 
 
 def main():
